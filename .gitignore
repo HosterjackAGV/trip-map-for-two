@@ -1,0 +1,7 @@
+content/
+private/
+app/data.js
+app/*.bin
+app/*.webp
+__pycache__/
+.sorgente

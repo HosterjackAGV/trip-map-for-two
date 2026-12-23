@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; manifest-src 'self'; worker-src 'self' blob:; connect-src 'self' https://tiles.openfreemap.org https://api.transitous.org https://routing.openstreetmap.de https://kozut.bkkinfo.hu https://api.open-meteo.com https://api.tomtom.com wss://relay.primal.net wss://nos.lol wss://nostr.mom wss://relay.damus.io wss://offchain.pub; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f3f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101916" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Budapest">
+<title>Budapest</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="servizi.css">
+<link rel="stylesheet" href="strada.css">
+</head>
+<body>
+<div id="safe" aria-hidden="true"></div>
+<div id="map"></div>
+<p id="mapmsg" hidden></p>
+<header id="top">
+  <span class="plate">Budapest</span>
+  <button id="clock" type="button"></button>
+  <input id="hour" type="range" min="360" max="1795" step="5" aria-labelledby="clock">
+</header>
+<div id="tools"></div>
+<div id="caption" hidden></div>
+<main id="panel">
+  <div id="phead"></div>
+  <div id="pbody" tabindex="-1"></div>
+</main>
+<nav id="tabs"></nav>
+<div id="guide" hidden></div>
+<div id="hello" hidden></div>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="vendor/maplibre-gl.js" defer></script>
+<script src="vendor/earcut.js" defer></script>
+<script src="vendor/qrcode.js" defer></script>
+<script src="vendor/firma.js" defer></script>
+<script src="engine.js" defer></script>
+<script src="data.js" defer></script>
+<script src="terrain.js" defer></script>
+<script src="landmarks.js" defer></script>
+<script src="city-worker.js" defer></script>
+<script src="scene.js" defer></script>
+<script src="trams.js" defer></script>
+<script src="fleet.js" defer></script>
+<script src="sync.js" defer></script>
+<script src="live.js" defer></script>
+<script src="strings.js" defer></script>
+<script src="ui.js" defer></script>
+<script src="stage.js" defer></script>
+<script src="servizi-dati.js" defer></script>
+<script src="servizi.js" defer></script>
+<script src="sensi.js" defer></script>
+<script src="strada-ui.js" defer></script>
+<script src="voce.js" defer></script>
+<script src="guide.js" defer></script>
+<script src="accesso.js" defer></script>
+<script src="app.js" defer></script>
+<script src="pages.js" defer></script>
+</body>
+</html>
